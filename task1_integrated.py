@@ -638,4 +638,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    # main()
+    # 下面的用于文件debug
+    data_source = FileDataSource("Rawdata.txt", 1.0)
+    if data_source:
+        monitor = EEGMonitor(data_source)
+        monitor.run()
